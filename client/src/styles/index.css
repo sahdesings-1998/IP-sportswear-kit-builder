@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  body {
+    background-color: #1b0d0b;
+    color: #f7f3ef;
+    overflow-x: hidden;
+  }
+}
+
+.studio-stage {
+  background: radial-gradient(circle at 50% 35%, #ffffff 0%, #f4f1ed 65%, #e8e2db 100%);
+}
+
+.glass-panel {
+  background: rgba(42, 21, 18, 0.85);
+  border: 1px solid rgba(247, 243, 239, 0.12);
+}
+
+.input-field {
+  @apply w-full rounded-lg border border-cream/15 bg-mahogany-dark px-3.5 py-2.5 text-sm text-cream placeholder:text-muted/50 transition-colors focus:border-copper focus:outline-none focus:ring-1 focus:ring-copper;
+}
+
+.input-label {
+  @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-muted;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-copper px-5 py-3 text-sm font-bold uppercase tracking-wider text-espresso transition-all hover:bg-copper-hover active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-cream/20 bg-mahogany px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-cream transition-all hover:border-copper/60 hover:bg-mahogany-light disabled:cursor-not-allowed disabled:opacity-50;
+}

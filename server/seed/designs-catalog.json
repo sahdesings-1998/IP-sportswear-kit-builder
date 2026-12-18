@@ -1,0 +1,1028 @@
+{
+  "football": [
+    {
+      "id": "san-siro",
+      "name": "San Siro",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Red / White",
+          "main": "#c8102e",
+          "contrast": "#f7f7f5",
+          "trim": "#c8102e",
+          "shorts": "#17181a",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "b",
+          "name": "Royal / White",
+          "main": "#1246b8",
+          "contrast": "#f7f7f5",
+          "trim": "#1246b8",
+          "shorts": "#17181a",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "c",
+          "name": "Black / White",
+          "main": "#17181a",
+          "contrast": "#f7f7f5",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "de-kuip",
+      "name": "De Kuip",
+      "collar": "v",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Red / Black",
+          "main": "#c8102e",
+          "contrast": "#17181a",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "b",
+          "name": "Royal / White",
+          "main": "#f7f7f5",
+          "contrast": "#1246b8",
+          "trim": "#1246b8",
+          "shorts": "#f7f7f5",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "c",
+          "name": "Black / Gold",
+          "main": "#c8911c",
+          "contrast": "#17181a",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "la-bombonera",
+      "name": "La Bombonera",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": true,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "White / Royal",
+          "main": "#f7f7f5",
+          "contrast": "#1246b8",
+          "trim": "#1246b8",
+          "shorts": "#1246b8",
+          "socks": "#f7f7f5"
+        },
+        {
+          "id": "b",
+          "name": "Red / White",
+          "main": "#f7f7f5",
+          "contrast": "#c8102e",
+          "trim": "#c8102e",
+          "shorts": "#c8102e",
+          "socks": "#f7f7f5"
+        },
+        {
+          "id": "c",
+          "name": "Black / Gold",
+          "main": "#f7f7f5",
+          "contrast": "#17181a",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#f7f7f5"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "celtic-park",
+      "name": "Celtic Park",
+      "collar": "v",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Green / White",
+          "main": "#f7f7f5",
+          "contrast": "#087a3e",
+          "trim": "#087a3e",
+          "shorts": "#f7f7f5",
+          "socks": "#087a3e"
+        },
+        {
+          "id": "b",
+          "name": "Red / White",
+          "main": "#f7f7f5",
+          "contrast": "#c8102e",
+          "trim": "#c8102e",
+          "shorts": "#f7f7f5",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "c",
+          "name": "Royal / White",
+          "main": "#f7f7f5",
+          "contrast": "#1246b8",
+          "trim": "#1246b8",
+          "shorts": "#f7f7f5",
+          "socks": "#1246b8"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "maracana",
+      "name": "Maracanã",
+      "collar": "v",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Red",
+          "main": "#c8102e",
+          "contrast": "#6d1220",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "b",
+          "name": "Royal",
+          "main": "#1246b8",
+          "contrast": "#101d42",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "c",
+          "name": "Black",
+          "main": "#17181a",
+          "contrast": "#3a3d42",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "wembley",
+      "name": "Wembley",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Green / White",
+          "main": "#f7f7f5",
+          "contrast": "#06402b",
+          "trim": "#06402b",
+          "shorts": "#06402b",
+          "socks": "#06402b"
+        },
+        {
+          "id": "b",
+          "name": "Red / White",
+          "main": "#f7f7f5",
+          "contrast": "#c8102e",
+          "trim": "#c8102e",
+          "shorts": "#17181a",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "c",
+          "name": "Black / White",
+          "main": "#f7f7f5",
+          "contrast": "#17181a",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "goodison",
+      "name": "Goodison",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Navy / White",
+          "main": "#f7f7f5",
+          "contrast": "#101d42",
+          "trim": "#101d42",
+          "shorts": "#101d42",
+          "socks": "#101d42"
+        },
+        {
+          "id": "b",
+          "name": "Red / White",
+          "main": "#f7f7f5",
+          "contrast": "#c8102e",
+          "trim": "#c8102e",
+          "shorts": "#17181a",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "c",
+          "name": "Green / White",
+          "main": "#f7f7f5",
+          "contrast": "#087a3e",
+          "trim": "#087a3e",
+          "shorts": "#f7f7f5",
+          "socks": "#087a3e"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "anfield",
+      "name": "Anfield",
+      "collar": "v",
+      "whites": false,
+      "goalkeeper": true,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Black / Red",
+          "main": "#17181a",
+          "contrast": "#c8102e",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "b",
+          "name": "Navy / Sky",
+          "main": "#101d42",
+          "contrast": "#5aa9e6",
+          "trim": "#101d42",
+          "shorts": "#101d42",
+          "socks": "#101d42"
+        },
+        {
+          "id": "c",
+          "name": "Black / Gold",
+          "main": "#17181a",
+          "contrast": "#c8911c",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "st-james-park",
+      "name": "St James' Park",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Black / White",
+          "main": "#f7f7f5",
+          "contrast": "#17181a",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "b",
+          "name": "Royal / White",
+          "main": "#f7f7f5",
+          "contrast": "#1246b8",
+          "trim": "#1246b8",
+          "shorts": "#f7f7f5",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "c",
+          "name": "Red / White",
+          "main": "#f7f7f5",
+          "contrast": "#c8102e",
+          "trim": "#c8102e",
+          "shorts": "#17181a",
+          "socks": "#c8102e"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "bernabeu",
+      "name": "Bernabeu",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": true,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Royal",
+          "main": "#1246b8",
+          "contrast": "#f7f7f5",
+          "trim": "#1246b8",
+          "shorts": "#1246b8",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "b",
+          "name": "Red",
+          "main": "#c8102e",
+          "contrast": "#f7f7f5",
+          "trim": "#c8102e",
+          "shorts": "#17181a",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "c",
+          "name": "Black",
+          "main": "#17181a",
+          "contrast": "#f7f7f5",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "hampden",
+      "name": "Hampden",
+      "collar": "v",
+      "whites": false,
+      "goalkeeper": true,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Royal",
+          "main": "#1246b8",
+          "contrast": "#f7f7f5",
+          "trim": "#f7f7f5",
+          "shorts": "#f7f7f5",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "b",
+          "name": "Green",
+          "main": "#087a3e",
+          "contrast": "#f7f7f5",
+          "trim": "#f7f7f5",
+          "shorts": "#087a3e",
+          "socks": "#087a3e"
+        },
+        {
+          "id": "c",
+          "name": "Claret",
+          "main": "#6d1220",
+          "contrast": "#f7f7f5",
+          "trim": "#f7f7f5",
+          "shorts": "#17181a",
+          "socks": "#6d1220"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "highbury",
+      "name": "Highbury",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": true,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "White / Maroon",
+          "main": "#f7f7f5",
+          "contrast": "#6d1220",
+          "trim": "#6d1220",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "b",
+          "name": "White / Royal",
+          "main": "#f7f7f5",
+          "contrast": "#101d42",
+          "trim": "#101d42",
+          "shorts": "#101d42",
+          "socks": "#101d42"
+        },
+        {
+          "id": "c",
+          "name": "White / Red",
+          "main": "#f7f7f5",
+          "contrast": "#17181a",
+          "trim": "#c8102e",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    }
+  ],
+  "rugby": [
+    {
+      "id": "twickenham",
+      "name": "Twickenham",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Navy / White",
+          "main": "#101d42",
+          "contrast": "#5aa9e6",
+          "trim": "#f7f7f5",
+          "shorts": "#101d42",
+          "socks": "#101d42"
+        },
+        {
+          "id": "b",
+          "name": "Red / White",
+          "main": "#c8102e",
+          "contrast": "#6d1220",
+          "trim": "#f7f7f5",
+          "shorts": "#17181a",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "c",
+          "name": "Black / Gold",
+          "main": "#17181a",
+          "contrast": "#f2a900",
+          "trim": "#f2a900",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "ellis-park",
+      "name": "Ellis Park",
+      "collar": "v",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Red / Black",
+          "main": "#17181a",
+          "contrast": "#c8102e",
+          "trim": "#f7f7f5",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "b",
+          "name": "Royal / White",
+          "main": "#f7f7f5",
+          "contrast": "#1246b8",
+          "trim": "#101d42",
+          "shorts": "#f7f7f5",
+          "socks": "#f7f7f5"
+        },
+        {
+          "id": "c",
+          "name": "Green / Gold",
+          "main": "#06402b",
+          "contrast": "#06402b",
+          "trim": "#f2a900",
+          "shorts": "#06402b",
+          "socks": "#06402b"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "eden-park",
+      "name": "Eden Park",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Black / Red",
+          "main": "#17181a",
+          "contrast": "#c8102e",
+          "trim": "#c8102e",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "b",
+          "name": "Navy / Sky",
+          "main": "#101d42",
+          "contrast": "#5aa9e6",
+          "trim": "#5aa9e6",
+          "shorts": "#101d42",
+          "socks": "#101d42"
+        },
+        {
+          "id": "c",
+          "name": "Maroon / White",
+          "main": "#6d1220",
+          "contrast": "#f7f7f5",
+          "trim": "#6d1220",
+          "shorts": "#f7f7f5",
+          "socks": "#f7f7f5"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "murrayfield",
+      "name": "Murrayfield",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Navy / White",
+          "main": "#101d42",
+          "contrast": "#f7f7f5",
+          "trim": "#101d42",
+          "shorts": "#101d42",
+          "socks": "#101d42"
+        },
+        {
+          "id": "b",
+          "name": "Green / White",
+          "main": "#087a3e",
+          "contrast": "#f7f7f5",
+          "trim": "#087a3e",
+          "shorts": "#f7f7f5",
+          "socks": "#087a3e"
+        },
+        {
+          "id": "c",
+          "name": "Red / Black",
+          "main": "#c8102e",
+          "contrast": "#17181a",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "cardiff-arms",
+      "name": "Cardiff Arms",
+      "collar": "v",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Red / White",
+          "main": "#c8102e",
+          "contrast": "#f7f7f5",
+          "trim": "#c8102e",
+          "shorts": "#f7f7f5",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "b",
+          "name": "Black / Gold",
+          "main": "#17181a",
+          "contrast": "#f2a900",
+          "trim": "#f2a900",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "c",
+          "name": "Royal / Yellow",
+          "main": "#1246b8",
+          "contrast": "#ffd400",
+          "trim": "#ffd400",
+          "shorts": "#1246b8",
+          "socks": "#1246b8"
+        }
+      ],
+      "goalkeeperColourways": []
+    }
+  ],
+  "cricket": [
+    {
+      "id": "lords",
+      "name": "Lord's",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Navy / Cyan",
+          "main": "#101d42",
+          "contrast": "#00a9ce",
+          "trim": "#00a9ce",
+          "shorts": "#101d42",
+          "socks": "#101d42"
+        },
+        {
+          "id": "b",
+          "name": "Maroon / Gold",
+          "main": "#6d1220",
+          "contrast": "#c9a227",
+          "trim": "#c9a227",
+          "shorts": "#6d1220",
+          "socks": "#6d1220"
+        },
+        {
+          "id": "c",
+          "name": "Royal / Silver",
+          "main": "#1246b8",
+          "contrast": "#d7dbe0",
+          "trim": "#f7f7f5",
+          "shorts": "#1246b8",
+          "socks": "#1246b8"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "oval",
+      "name": "The Oval",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Green / Gold",
+          "main": "#087a3e",
+          "contrast": "#c9a227",
+          "trim": "#17181a",
+          "shorts": "#087a3e",
+          "socks": "#087a3e"
+        },
+        {
+          "id": "b",
+          "name": "Black / Red",
+          "main": "#3a3d40",
+          "contrast": "#c8102e",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "c",
+          "name": "Sky / Navy",
+          "main": "#5aa9e6",
+          "contrast": "#f7f7f5",
+          "trim": "#101d42",
+          "shorts": "#101d42",
+          "socks": "#101d42"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "eden-gardens",
+      "name": "Eden Gardens",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Red",
+          "main": "#c8102e",
+          "contrast": "#6d1220",
+          "trim": "#c9a227",
+          "shorts": "#c8102e",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "b",
+          "name": "Royal",
+          "main": "#1246b8",
+          "contrast": "#00a9ce",
+          "trim": "#f7f7f5",
+          "shorts": "#1246b8",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "c",
+          "name": "Black",
+          "main": "#17181a",
+          "contrast": "#5b2a86",
+          "trim": "#d7dbe0",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "mcg",
+      "name": "MCG",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Green / Gold",
+          "main": "#087a3e",
+          "contrast": "#c9a227",
+          "trim": "#087a3e",
+          "shorts": "#087a3e",
+          "socks": "#087a3e"
+        },
+        {
+          "id": "b",
+          "name": "White / Royal",
+          "main": "#f7f7f5",
+          "contrast": "#1246b8",
+          "trim": "#1246b8",
+          "shorts": "#f7f7f5",
+          "socks": "#f7f7f5"
+        },
+        {
+          "id": "c",
+          "name": "Black / Gold",
+          "main": "#17181a",
+          "contrast": "#c9a227",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "newlands",
+      "name": "Newlands",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Royal / Red",
+          "main": "#1246b8",
+          "contrast": "#c8102e",
+          "trim": "#f7f7f5",
+          "shorts": "#1246b8",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "b",
+          "name": "Black / Orange",
+          "main": "#17181a",
+          "contrast": "#f26419",
+          "trim": "#777d84",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "c",
+          "name": "Emerald / White",
+          "main": "#087a3e",
+          "contrast": "#f7f7f5",
+          "trim": "#bcd8cc",
+          "shorts": "#087a3e",
+          "socks": "#087a3e"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "whites",
+      "name": "Whites",
+      "collar": "crew",
+      "whites": true,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Whites",
+          "main": "#f7f7f5",
+          "contrast": "#f7f7f5",
+          "trim": "#f7f7f5",
+          "shorts": "#f7f7f5",
+          "socks": "#f7f7f5"
+        }
+      ],
+      "goalkeeperColourways": []
+    }
+  ],
+  "hockey": [
+    {
+      "id": "lee-valley",
+      "name": "Lee Valley",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Red / White",
+          "main": "#c8102e",
+          "contrast": "#f7f7f5",
+          "trim": "#c8102e",
+          "shorts": "#f7f7f5",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "b",
+          "name": "Royal / Black",
+          "main": "#1246b8",
+          "contrast": "#17181a",
+          "trim": "#1246b8",
+          "shorts": "#17181a",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "c",
+          "name": "Green / White",
+          "main": "#087a3e",
+          "contrast": "#f7f7f5",
+          "trim": "#087a3e",
+          "shorts": "#f7f7f5",
+          "socks": "#087a3e"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "amstelveen",
+      "name": "Amstelveen",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Orange / Black",
+          "main": "#f26419",
+          "contrast": "#17181a",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#f26419"
+        },
+        {
+          "id": "b",
+          "name": "Navy / White",
+          "main": "#5aa9e6",
+          "contrast": "#f7f7f5",
+          "trim": "#f7f7f5",
+          "shorts": "#f7f7f5",
+          "socks": "#101d42"
+        },
+        {
+          "id": "c",
+          "name": "Maroon / Gold",
+          "main": "#6d1220",
+          "contrast": "#c9a227",
+          "trim": "#6d1220",
+          "shorts": "#6d1220",
+          "socks": "#c9a227"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "kalinga",
+      "name": "Kalinga",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Royal",
+          "main": "#1246b8",
+          "contrast": "#f7f7f5",
+          "trim": "#1246b8",
+          "shorts": "#101d42",
+          "socks": "#1246b8"
+        },
+        {
+          "id": "b",
+          "name": "Red",
+          "main": "#c8102e",
+          "contrast": "#f7f7f5",
+          "trim": "#c8102e",
+          "shorts": "#17181a",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "c",
+          "name": "Black",
+          "main": "#17181a",
+          "contrast": "#777d84",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "yves-du-manoir",
+      "name": "Yves-du-Manoir",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Black / Pink",
+          "main": "#17181a",
+          "contrast": "#ec6cae",
+          "trim": "#ec6cae",
+          "shorts": "#17181a",
+          "socks": "#17181a"
+        },
+        {
+          "id": "b",
+          "name": "Navy / Yellow",
+          "main": "#101d42",
+          "contrast": "#ffd400",
+          "trim": "#ffd400",
+          "shorts": "#101d42",
+          "socks": "#101d42"
+        },
+        {
+          "id": "c",
+          "name": "White / Red",
+          "main": "#f7f7f5",
+          "contrast": "#c8102e",
+          "trim": "#c8102e",
+          "shorts": "#f7f7f5",
+          "socks": "#c8102e"
+        }
+      ],
+      "goalkeeperColourways": []
+    },
+    {
+      "id": "surbiton",
+      "name": "Surbiton",
+      "collar": "crew",
+      "whites": false,
+      "goalkeeper": false,
+      "colourways": [
+        {
+          "id": "a",
+          "name": "Green / White",
+          "main": "#087a3e",
+          "contrast": "#f7f7f5",
+          "trim": "#087a3e",
+          "shorts": "#f7f7f5",
+          "socks": "#087a3e"
+        },
+        {
+          "id": "b",
+          "name": "Red / Black",
+          "main": "#c8102e",
+          "contrast": "#17181a",
+          "trim": "#17181a",
+          "shorts": "#17181a",
+          "socks": "#c8102e"
+        },
+        {
+          "id": "c",
+          "name": "Purple / White",
+          "main": "#5b2a86",
+          "contrast": "#f7f7f5",
+          "trim": "#5b2a86",
+          "shorts": "#f7f7f5",
+          "socks": "#5b2a86"
+        }
+      ],
+      "goalkeeperColourways": []
+    }
+  ]
+}
